@@ -1284,8 +1284,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         },
         {
           name: 'MuseBell-Duo',
-          chromeUrl:
-            'https://chromewebstore.google.com/detail/dnlkphfhchcddfnhhdcjbdhfmlabhogf',
+          chromeUrl: 'https://chromewebstore.google.com/detail/dnlkphfhchcddfnhhdcjbdhfmlabhogf',
           edgeReason: 'storeReasonUnpublished',
         },
       ],

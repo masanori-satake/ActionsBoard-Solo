@@ -1272,8 +1272,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         },
         {
           name: 'ActionsBoard-Solo',
-          chromeUrl:
-            'https://chromewebstore.google.com/detail/actionsboard-solo-github/oofegjdjnldkikigimkadlleaiolionm',
+          chromeReason: 'storeReasonUnpublished',
           edgeUrl:
             'https://microsoftedge.microsoft.com/addons/detail/coipcfklopapiieokkgdopgnkboaekla',
         },
@@ -1282,6 +1281,12 @@ document.addEventListener('DOMContentLoaded', async () => {
           chromeReason: 'storeReasonUnpublished',
           edgeUrl:
             'https://microsoftedge.microsoft.com/addons/detail/nbnjdnbmglineinhnjklmfgcnblbofoo',
+        },
+        {
+          name: 'MuseBell-Duo',
+          chromeUrl: 'https://chromewebstore.google.com/detail/dnlkphfhchcddfnhhdcjbdhfmlabhogf',
+          edgeUrl:
+            'https://microsoftedge.microsoft.com/addons/detail/abncmnfgllppjkobnjigedhpjjcogejc',
         },
       ],
     },

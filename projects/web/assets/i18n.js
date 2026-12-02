@@ -20,7 +20,7 @@ const i18n = {
     feature4_title: 'アダプティブ・ポーリング',
     feature4_p: '利用状況に応じて API 通信頻度を最適化。通知も最小限の認知負荷で受け取れます。',
     cta_title: '今すぐ始めましょう',
-    cta_p: 'Chrome ウェブストアから無料でインストールできます。',
+    cta_p: 'Microsoft Edge アドオンから無料でインストールできます。',
     links_title: 'リンク',
     link_usage: '使いかたガイド',
     link_privacy: 'プライバシーポリシー',
@@ -82,7 +82,7 @@ const i18n = {
     feature4_p:
       'Optimizes API communication frequency based on usage. Receive notifications with minimal cognitive load.',
     cta_title: 'Get Started Now',
-    cta_p: 'Available for free on the Chrome Web Store.',
+    cta_p: 'Available for free on Microsoft Edge Add-ons.',
     links_title: 'Links',
     link_usage: 'Usage Guide',
     link_privacy: 'Privacy Policy',

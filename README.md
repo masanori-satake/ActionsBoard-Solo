@@ -5,7 +5,6 @@
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](#-privacy--security)
 
-
 <p align="center">
   <strong>Language / 言語:</strong> <a href="#english">English</a> | <a href="#japanese">日本語</a>
 </p>

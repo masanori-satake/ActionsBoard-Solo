@@ -1,6 +1,8 @@
 # ActionsBoard-Solo ストア掲載文正本（Chrome Web Store）
 
-> READMEと `_locales` から起こしたもので、ストア側の現行文と未照合です。照合は提出時に行います。
+> READMEと `_locales` から起こしたもので、2026-12-09 にストア側の現行文と照合済みです。
+> 照合結果: Edge版（`edge.md`）の詳細説明は README 転記で、Edge の現行掲載文とは別物でした。
+> 詳細本文の大書き換えは行っていないため、提出時は現行文との差分を再確認してください。
 
 ## 基本情報
 
@@ -96,7 +98,7 @@ The developer assumes no responsibility or liability for any damage, data loss, 
 
 ### タイトル
 
-`ActionsBoard-Solo - GitHub Actions の実行状況をリアルタイム監視`
+`ActionsBoard-Solo - GitHub Actionsの実行状況を一括監視`
 
 ### 概要
 
@@ -124,10 +126,10 @@ The developer assumes no responsibility or liability for any damage, data loss, 
 - データ収集: なし。設定とデータは端末内（chrome.storage.local）に保存し、開発者のサーバーへ送信しません。
 - リモートコード: 使用しません。
 - 権限: storage, alarms, notifications, sidePanel
-- ホスト権限: https://api.github.com/_, https://_/_, http://_/*
+- ホスト権限: `https://api.github.com/*`、任意で `https://*/*`, `http://*/*`
 
 ## 提出時チェック
 
-- ストア側現行文との照合
+- 提出時点のストア現行文との再照合（前回照合: 2026-12-09）
 - 短い説明と `_locales` の一致
 - 申告内容と manifest 権限の一致

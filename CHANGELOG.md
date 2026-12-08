@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.4.11] - 2026-12-09
+
+### English
+
+- Reconciled the canonical store listing text under `store-listing/` against the live store text (2026-12-09) and recorded the result in both files: the detailed description in `edge.md` is a transcription of the README and differs from the live Edge listing, so which text wins must be decided at submission time (the body was not rewritten). Also fixed clear errors: the Chrome Web Store link in the `edge.md` installation section now points to Microsoft Edge Add-ons, the Edge public page URL and product ID were added, the Japanese name in the detailed description was unified to the `_locales` name (「GitHub Actionsの実行状況を一括監視」) in both files, and the collapsed host-permission notation was restored with code formatting. No behaviour change, and no store submission for this version.
+
+### 日本語
+
+- ストア掲載文の正本（`store-listing/`）をストア側の現行文と照合し（2026-12-09）、結果を両ファイルに記録しました。`edge.md` の詳細説明は README 転記で Edge の現行掲載文とは別物であり、どちらを正とするかは提出時に決める必要があります（本文の大書き換えは行っていません）。あわせて明らかな誤りを直しました。`edge.md` のインストール節の Chrome ウェブストアへのリンクを Microsoft Edge アドオンへ差し替えて Edge 公開ページの URL と製品 ID を追加し、両ファイルの詳細説明内の日本語名を `_locales` の名前（「GitHub Actionsの実行状況を一括監視」）に統一し、崩れていたホスト権限の表記をコード表記に戻しました。動作の変更はなく、この版はストアへ提出しません。
+
 ## [1.4.10] - 2026-12-09
 
 ### English

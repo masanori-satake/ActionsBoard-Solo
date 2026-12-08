@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.4.9] - 2026-12-08
+
+### English
+
+- Added the store-listing source of truth under `store-listing/` (Chrome / Edge). No behaviour change.
+
+### 日本語
+
+- ストア掲載文の正本を `store-listing/`（Chrome / Edge）に追加しました。動作の変更はありません。
+
 ## [1.4.8] - 2026-12-08
 
 ### English

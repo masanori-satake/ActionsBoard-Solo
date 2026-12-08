@@ -1,9 +1,19 @@
 # ActionsBoard-Solo - GitHub Actions Real-time Monitor
 
-[![version](https://img.shields.io/badge/version-1.4.9-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.4.10-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/oofegjdjnldkikigimkadlleaiolionm?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/oofegjdjnldkikigimkadlleaiolionm)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](#-privacy--security)
+
+<p align="center">
+  <strong>Language / 言語:</strong> <a href="#english">English</a> | <a href="#japanese">日本語</a>
+</p>
+
+---
+
+<a id="english"></a>
+
+## English
 
 ~ Streamline your CI/CD workflow monitoring with a smart, context-oriented, 100% local Chrome extension dashboard ~
 
@@ -67,28 +77,66 @@ The developer assumes no responsibility or liability for any damage, data loss, 
 
 ---
 
-## 🇯🇵 日本語
+<a id="japanese"></a>
 
-### タイトル
-
-`ActionsBoard-Solo - GitHub Actions の実行状況をリアルタイム監視`
+## 日本語
 
 ### 概要
 
-**ActionsBoard-Solo** は、全リポジトリの GitHub Actions ワークフローの成功・失敗ステータスを一覧ダッシュボード化し、CI/CD の失敗にいち早く気づいてビルド待ち時間を削減するローカル完結型 Chrome 拡張機能です。
+**ActionsBoard-Solo** は、GitHub Actions のワークフローと GitHub Pages のデプロイ状況をリアルタイムに監視する、プライバシー重視の Chrome 拡張機能です。
 
-開発者、チームリード、運用保守といったユーザーのコンテキストに合わせた視点で情報を集約。外部サーバーを介さず、ブラウザから直接 GitHub API を通信する安全な設計です。
+複数のリポジトリを扱うと、ビルドの状態があちこちに散らばり、ビルド待ちの間に集中が途切れがちです。ActionsBoard-Solo は CI/CD の状況を一つのダッシュボードにまとめ、開発者・チームリード・運用担当といった役割に合わせた見方で表示します。外部サーバーを使わず完全ローカルで動作し、ブラウザから直接 GitHub API と通信します。
 
-### 主要機能
+設計方針については [AGENTS.md](AGENTS.md) を参照してください。
 
-- **コンテキスト指向型ダッシュボード:** 自分自身のアクティビティ（My Activity）、ワークスペース全体の健全性、運用バッチ監視など目的別に切り替え可能。
-- **2段階デプロイ追跡:** ワークフローの実行完了だけでなく、GitHub Pages への反映までを一気通貫で監視。
-- **ノイズレス通知:** 自分に関連するビルド失敗などの重要な状態変化のみを通知。
-- **完全ローカル＆プライバシー重視:** 外部サーバー通信・データ収集・外部依存ライブラリを一切使用しない Pure Vanilla JS 構成。
+### 主な機能
+
+- **文脈に合わせた監視ダッシュボード:** 自分の作業（`My Activity`）、ワークスペース全体の状態、運用のまとめ監視を切り替えて表示できます。
+- **CI/CD とデプロイの2段階追跡:** GitHub Actions のワークフロー完了だけでなく、その後の GitHub Pages への反映まで追跡します。
+- **静かな失敗通知:** 重要な状態変化やビルド失敗をすぐに知らせ、気にし続ける負担を減らします。
+- **適応型ポーリング:** API の確認間隔を自動で調整します（前面では30秒、背面では間隔を広げます）。API の利用上限に配慮した動作です。
+- **Material Design 3 の UI:** Google の Material 3 に沿った、見やすく分かりやすい画面です。
+- **外部サーバー不要:** 開発の流れにそのまま組み込める、サーバー依存のない道具です。
+
+### インストール
+
+#### 🚀 Chrome ウェブストアから（推奨）
+
+[![Chrome ウェブストアで入手](projects/web/assets/chrome-web-store-badge.png)](https://chromewebstore.google.com/detail/oofegjdjnldkikigimkadlleaiolionm)
+
+#### 🛠️ ソースコードから
+
+1. このリポジトリをクローンまたはダウンロードします。
+2. ブラウザで拡張機能の管理ページ（`chrome://extensions`）を開きます。
+3. 右上の「デベロッパー モード」をオンにします。
+4. 「パッケージ化されていない拡張機能を読み込む」をクリックし、`projects/app` フォルダを選択します。
+
+### 使い方
+
+1. 拡張機能のオプションを開き、GitHub の Personal Access Token（PAT）を設定します。
+2. 監視したいリポジトリをワークスペースとして登録します。
+3. ポップアップまたはサイドパネルで、ワークフローの状態をリアルタイムに確認します。
+
+### 🔒 プライバシーとセキュリティ
+
+ActionsBoard-Solo は、プライバシーを最優先に設計しています。
+
+- **完全ローカル実行:** ブラウザから GitHub API と直接通信します。中継サーバーや外部プロキシ、追跡サービスは使いません。
+- **データ収集なし:** 利用状況の送信、アクセス解析、広告トラッカー、ユーザーデータの収集は行いません。
+- **Pure Vanilla JS:** 標準の Web API と Vanilla JS だけで作られており、外部ライブラリへの依存がありません。
+
+### ディレクトリ構成
+
+- `projects/app/`: Chrome 拡張機能の本体
+- `docs/`: 設計と仕様
 
 ### 免責事項
 
 本ソフトウェアは個人が提供するオープンソースプロジェクトであり、いかなる種類の保証もなく「現状有姿」で提供されます。本ソフトウェアの利用により生じた損害、データ損失、または業務中断について、開発者は責任を負いません。利用は自己責任でお願いします。
+
+### ライセンス
+
+[MIT License](LICENSE)
 
 ---
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.4.10] - 2026-12-09
+
+### English
+
+- Expanded the Japanese README to a full translation with the same sections as the English text, and added a language switch. No behaviour change.
+
+### 日本語
+
+- README の日本語を、英語と同じ節構成の全文に拡張し、言語切替を追加しました。動作の変更はありません。
+
 ## [1.4.9] - 2026-12-08
 
 ### English

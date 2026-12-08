@@ -1,6 +1,6 @@
 # ActionsBoard-Solo - GitHub Actions Real-time Monitor
 
-[![version](https://img.shields.io/badge/version-1.4.10-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.4.11-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/oofegjdjnldkikigimkadlleaiolionm?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/oofegjdjnldkikigimkadlleaiolionm)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](#-privacy--security)

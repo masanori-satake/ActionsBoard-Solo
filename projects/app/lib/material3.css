@@ -1,3 +1,9 @@
+/* Reserve the scrollbar gutter so content does not shift (and no
+   horizontal scrollbar appears) when the vertical scrollbar toggles. */
+html {
+  scrollbar-gutter: stable;
+}
+
 :root {
   /* --- Material 3 Color System (Baseline Light) --- */
   --md-sys-color-primary: #0056d2;

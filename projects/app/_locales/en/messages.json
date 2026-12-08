@@ -6,7 +6,7 @@
     "message": "ActionsBoard"
   },
   "extDescription": {
-    "message": "Track GitHub Actions runs in your registered workspaces from one dashboard. Spot CI failures at a glance & jump to logs."
+    "message": "Track GitHub Actions runs in your registered workspaces from one dashboard. Spot CI failures at a glance & jump to logs. Fully local"
   },
   "defaultAuthName": {
     "message": "Default"

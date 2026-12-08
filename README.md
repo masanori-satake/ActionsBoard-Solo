@@ -1,6 +1,6 @@
 # ActionsBoard-Solo - GitHub Actions Real-time Monitor
 
-[![version](https://img.shields.io/badge/version-1.4.8-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.4.9-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/oofegjdjnldkikigimkadlleaiolionm?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/oofegjdjnldkikigimkadlleaiolionm)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](#-privacy--security)
@@ -93,3 +93,5 @@ The developer assumes no responsibility or liability for any damage, data loss, 
 ---
 
 © 2026 Masanori SATAKE
+
+ストア掲載文の正本: [store-listing/](store-listing/)

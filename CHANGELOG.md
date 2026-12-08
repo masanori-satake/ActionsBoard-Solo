@@ -1,0 +1,13 @@
+# Changelog
+
+## [1.4.8] - 2026-12-08
+
+### English
+
+- Replaced the browser's built-in alert and confirmation dialogs on the options page with the extension's own dialog, matching the existing modal style.
+- Confirmed that the popup already guides first-time users (no account or workspace registered) to the settings page from its empty state.
+
+### 日本語
+
+- 設定画面で使っていたブラウザ標準の警告・確認ダイアログを、既存のモーダルと同じ見た目の自前ダイアログに置き換えました。
+- 初回利用時（アカウント・ワークスペース未登録）にポップアップの空状態から設定画面へ進める導線が既にあることを確認しました。

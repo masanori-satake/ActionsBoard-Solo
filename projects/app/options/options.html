@@ -505,6 +505,30 @@
       </div>
     </dialog>
 
+    <!-- Modal for messages and confirmations (replaces alert/confirm) -->
+    <dialog
+      id="message-dialog"
+      aria-labelledby="message-dialog-text"
+      style="
+        border: none;
+        border-radius: var(--md-sys-shape-large);
+        padding: var(--md-sys-spacing-4);
+        background-color: var(--md-sys-color-surface-container-high);
+        box-shadow: var(--md-sys-elevation-3);
+        width: 400px;
+        max-width: 90vw;
+      "
+    >
+      <p id="message-dialog-text" class="md-sys-typescale-body-large"></p>
+      <div
+        class="button-row"
+        style="justify-content: flex-end; margin-top: var(--md-sys-spacing-4)"
+      >
+        <button id="message-dialog-cancel" class="btn-outline" data-i18n="btnCancel">Cancel</button>
+        <button id="message-dialog-ok" class="btn-primary" data-i18n="btnOk">OK</button>
+      </div>
+    </dialog>
+
     <script src="options.js"></script>
   </body>
 </html>

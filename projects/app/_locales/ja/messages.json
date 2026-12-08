@@ -371,6 +371,9 @@
   "btnSave": {
     "message": "保存"
   },
+  "btnOk": {
+    "message": "OK"
+  },
   "btnCancel": {
     "message": "キャンセル"
   },

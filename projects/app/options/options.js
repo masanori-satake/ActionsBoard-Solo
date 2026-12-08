@@ -26,6 +26,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     soloModal: document.getElementById('solo-modal'),
     soloModalClose: document.getElementById('solo-modal-close'),
     soloModalContent: document.getElementById('solo-modal-content'),
+    messageDialog: document.getElementById('message-dialog'),
+    messageDialogText: document.getElementById('message-dialog-text'),
+    messageDialogOk: document.getElementById('message-dialog-ok'),
+    messageDialogCancel: document.getElementById('message-dialog-cancel'),
   };
 
   function applyI18n() {
@@ -144,6 +148,35 @@ document.addEventListener('DOMContentLoaded', async () => {
     setTimeout(() => {
       elements.toast.style.display = 'none';
     }, duration);
+  }
+
+  // ブラウザ標準の警告・確認ダイアログの代わりに使う自前ダイアログ。
+  // 確認モードではキャンセルボタンを出し、OK で true、それ以外で false を返す。
+  function showMessageDialog(message, isConfirm) {
+    return new Promise((resolve) => {
+      elements.messageDialogText.textContent = message;
+      elements.messageDialogCancel.style.display = isConfirm ? '' : 'none';
+      const cleanup = (result) => {
+        elements.messageDialogOk.onclick = null;
+        elements.messageDialogCancel.onclick = null;
+        elements.messageDialog.oncancel = null;
+        if (elements.messageDialog.open) elements.messageDialog.close();
+        resolve(result);
+      };
+      elements.messageDialogOk.onclick = () => cleanup(true);
+      elements.messageDialogCancel.onclick = () => cleanup(false);
+      elements.messageDialog.oncancel = () => cleanup(false);
+      elements.messageDialog.showModal();
+      elements.messageDialogOk.focus();
+    });
+  }
+
+  function showAlertDialog(message) {
+    return showMessageDialog(message, false);
+  }
+
+  function showConfirmDialog(message) {
+    return showMessageDialog(message, true);
   }
 
   // --- API Settings Logic ---
@@ -359,11 +392,11 @@ document.addEventListener('DOMContentLoaded', async () => {
     const auth = config.authConfigs[index];
     const isUsed = config.workspaces.some((ws) => ws.authConfigId === auth.id);
     if (isUsed) {
-      alert(chrome.i18n.getMessage('deleteAuthInUseError'));
+      showAlertDialog(chrome.i18n.getMessage('deleteAuthInUseError'));
       return;
     }
 
-    if (confirm(chrome.i18n.getMessage('deleteAuthConfirm', [auth.name]))) {
+    if (await showConfirmDialog(chrome.i18n.getMessage('deleteAuthConfirm', [auth.name]))) {
       config.authConfigs.splice(index, 1);
       await chrome.storage.local.set({ authConfigs: config.authConfigs });
       renderAuthConfigs();
@@ -602,9 +635,9 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // --- Modal Logic ---
 
-  function openWorkspaceModal(index = -1) {
+  async function openWorkspaceModal(index = -1) {
     if (!config.authConfigs || config.authConfigs.length === 0) {
-      alert(chrome.i18n.getMessage('noAccountsRegistered'));
+      await showAlertDialog(chrome.i18n.getMessage('noAccountsRegistered'));
       openAuthModal();
       return;
     }
@@ -730,7 +763,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           ws.items = [...manualItems, ...newRepoItems];
           showToast(chrome.i18n.getMessage('workflowsUpdated'));
         } catch (err) {
-          alert(`Error: ${err.message}`);
+          showAlertDialog(`Error: ${err.message}`);
         } finally {
           reloadBtn.disabled = false;
           reloadBtn.innerHTML = `
@@ -878,14 +911,14 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   async function deleteWorkspace(index) {
-    if (confirm(chrome.i18n.getMessage('deleteWorkspaceConfirm'))) {
+    if (await showConfirmDialog(chrome.i18n.getMessage('deleteWorkspaceConfirm'))) {
       config.workspaces.splice(index, 1);
       await saveWorkspaces();
     }
   }
 
   async function deleteItem(wsIdx, itemIdx) {
-    if (confirm(chrome.i18n.getMessage('deleteItemConfirm'))) {
+    if (await showConfirmDialog(chrome.i18n.getMessage('deleteItemConfirm'))) {
       config.workspaces[wsIdx].items.splice(itemIdx, 1);
       await saveWorkspaces();
     }
@@ -902,9 +935,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   elements.addWorkspaceRepoBtn.onclick = () => openRepoWorkspaceModal();
   elements.modalCancel.onclick = () => elements.modal.close();
 
-  function openRepoWorkspaceModal() {
+  async function openRepoWorkspaceModal() {
     if (!config.authConfigs || config.authConfigs.length === 0) {
-      alert(chrome.i18n.getMessage('noAccountsRegistered'));
+      await showAlertDialog(chrome.i18n.getMessage('noAccountsRegistered'));
       openAuthModal();
       return;
     }
@@ -1045,7 +1078,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   // --- Config Management ---
 
   document.getElementById('reset-config').onclick = async () => {
-    if (confirm(chrome.i18n.getMessage('resetConfirm'))) {
+    if (await showConfirmDialog(chrome.i18n.getMessage('resetConfirm'))) {
       await chrome.storage.local.clear();
       location.reload();
     }
@@ -1133,10 +1166,10 @@ document.addEventListener('DOMContentLoaded', async () => {
             });
             location.reload();
           } else {
-            alert(chrome.i18n.getMessage('errInvalidConfigFile'));
+            showAlertDialog(chrome.i18n.getMessage('errInvalidConfigFile'));
           }
         } catch {
-          alert(chrome.i18n.getMessage('errFileLoadFailed'));
+          showAlertDialog(chrome.i18n.getMessage('errFileLoadFailed'));
         }
       };
       reader.readAsText(file);

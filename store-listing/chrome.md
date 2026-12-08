@@ -30,7 +30,6 @@ Track GitHub Actions runs in your registered workspaces from one dashboard. Spot
 
 # ActionsBoard-Solo - GitHub Actions Real-time Monitor
 
-
 ~ Streamline your CI/CD workflow monitoring with a smart, context-oriented, 100% local Chrome extension dashboard ~
 
 ## Overview
@@ -125,7 +124,7 @@ The developer assumes no responsibility or liability for any damage, data loss, 
 - データ収集: なし。設定とデータは端末内（chrome.storage.local）に保存し、開発者のサーバーへ送信しません。
 - リモートコード: 使用しません。
 - 権限: storage, alarms, notifications, sidePanel
-- ホスト権限: https://api.github.com/*, https://*/*, http://*/*
+- ホスト権限: https://api.github.com/_, https://_/_, http://_/*
 
 ## 提出時チェック
 

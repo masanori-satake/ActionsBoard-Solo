@@ -6,7 +6,7 @@
     "message": "ActionsBoard"
   },
   "extDescription": {
-    "message": "全リポジトリの GitHub Actions ワークフローの成功・失敗ステータスを一覧ダッシュボード化。CI/CDの失敗にいち早く気づき、ビルド待ち時間を削減します。"
+    "message": "全リポジトリの GitHub Actions ワークフローの成功・失敗ステータスを一覧ダッシュボード化。CI/CDの失敗にいち早く気づき、ビルド待ち時間を削減します。完全ローカル。"
   },
   "defaultAuthName": {
     "message": "デフォルト"

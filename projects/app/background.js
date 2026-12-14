@@ -1,5 +1,5 @@
 /**
- * ActionsBoard-Solo Background Service Worker
+ * ActionsBoard-Duo Background Service Worker
  */
 
 importScripts('utils.js');
@@ -18,7 +18,7 @@ let isPolling = false;
 // --- Lifecycle ---
 
 chrome.runtime.onInstalled.addListener(async () => {
-  console.log('[ActionsBoard-Solo] Extension installed');
+  console.log('[ActionsBoard-Duo] Extension installed');
   setupAlarm(POLL_INTERVAL_BG);
 });
 
@@ -247,7 +247,7 @@ async function poll() {
               }
             } catch (err) {
               console.error(
-                `[ActionsBoard-Solo] Error polling ${key} with ${authConfig.name}:`,
+                `[ActionsBoard-Duo] Error polling ${key} with ${authConfig.name}:`,
                 err,
               );
               results.runs[key] = { status: 'error', conclusion: 'error', error: err.message };
@@ -317,7 +317,7 @@ async function fetchWorkflowRuns(settings, item, count) {
     }));
   } catch (err) {
     console.error(
-      '[ActionsBoard-Solo] fetchWorkflowRuns error: ' +
+      '[ActionsBoard-Duo] fetchWorkflowRuns error: ' +
         (err?.name || 'Error') +
         ' ' +
         (err?.message || err),
@@ -340,7 +340,7 @@ async function fetchCurrentUser(authConfig) {
       return data.login;
     }
   } catch (err) {
-    console.error(`[ActionsBoard-Solo] Error fetching current user for ${authConfig.name}:`, err);
+    console.error(`[ActionsBoard-Duo] Error fetching current user for ${authConfig.name}:`, err);
   }
   return null;
 }

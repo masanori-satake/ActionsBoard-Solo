@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "ActionsBoard-Solo - GitHub Actionsの実行状況を一括監視"
+    "message": "ActionsBoard-Duo - GitHub Actionsの実行状況を一括監視"
   },
   "extShortName": {
     "message": "ActionsBoard"
@@ -111,7 +111,7 @@
     "message": "$1日前"
   },
   "pageTitle": {
-    "message": "ActionsBoard-Solo 設定"
+    "message": "ActionsBoard-Duo 設定"
   },
   "sectionAccounts": {
     "message": "アカウント"

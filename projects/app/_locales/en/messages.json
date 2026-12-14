@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "ActionsBoard-Solo - GitHub Actions Dashboard & Failure Monitor"
+    "message": "ActionsBoard-Duo - GitHub Actions Dashboard & Failure Monitor"
   },
   "extShortName": {
     "message": "ActionsBoard"
@@ -111,7 +111,7 @@
     "message": "$1d ago"
   },
   "pageTitle": {
-    "message": "ActionsBoard-Solo Settings"
+    "message": "ActionsBoard-Duo Settings"
   },
   "sectionAccounts": {
     "message": "Accounts"

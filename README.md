@@ -1,6 +1,6 @@
-# ActionsBoard-Solo - GitHub Actions Real-time Monitor
+# ActionsBoard-Duo - GitHub Actions Real-time Monitor
 
-[![version](https://img.shields.io/badge/version-1.4.11-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.4.12-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/oofegjdjnldkikigimkadlleaiolionm?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/oofegjdjnldkikigimkadlleaiolionm)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](#-privacy--security)
@@ -19,9 +19,9 @@
 
 ## Overview
 
-**ActionsBoard-Solo** is a privacy-first Chrome extension designed to monitor **GitHub Actions** workflows and GitHub Pages deployment statuses in real time.
+**ActionsBoard-Duo** is a privacy-first Chrome extension designed to monitor **GitHub Actions** workflows and GitHub Pages deployment statuses in real time.
 
-Managing multiple repositories often leads to scattered build statuses and lost productivity during build wait times. ActionsBoard-Solo consolidates all your **ci-cd** pipelines into a unified **monitoring-dashboard**, tailored specifically to developer roles (Developer, Team Lead, Operations). Operating 100% locally without external servers, it directly interacts with the official GitHub API right from your browser.
+Managing multiple repositories often leads to scattered build statuses and lost productivity during build wait times. ActionsBoard-Duo consolidates all your **ci-cd** pipelines into a unified **monitoring-dashboard**, tailored specifically to developer roles (Developer, Team Lead, Operations). Operating 100% locally without external servers, it directly interacts with the official GitHub API right from your browser.
 
 For design philosophy and guidelines, please refer to [AGENTS.md](AGENTS.md).
 
@@ -55,7 +55,7 @@ For design philosophy and guidelines, please refer to [AGENTS.md](AGENTS.md).
 
 ## 🔒 Privacy & Security
 
-ActionsBoard-Solo is engineered with a strict **Privacy-First** architecture:
+ActionsBoard-Duo is engineered with a strict **Privacy-First** architecture:
 
 - **100% Local Execution:** Communicates exclusively with the GitHub API directly from your browser. No middleman servers, external proxies, or tracking services.
 - **Zero Data Collection:** No telemetry, analytics, advertising trackers, or user data collection.
@@ -83,9 +83,9 @@ The developer assumes no responsibility or liability for any damage, data loss, 
 
 ### 概要
 
-**ActionsBoard-Solo** は、GitHub Actions のワークフローと GitHub Pages のデプロイ状況をリアルタイムに監視する、プライバシー重視の Chrome 拡張機能です。
+**ActionsBoard-Duo** は、GitHub Actions のワークフローと GitHub Pages のデプロイ状況をリアルタイムに監視する、プライバシー重視の Chrome 拡張機能です。
 
-複数のリポジトリを扱うと、ビルドの状態があちこちに散らばり、ビルド待ちの間に集中が途切れがちです。ActionsBoard-Solo は CI/CD の状況を一つのダッシュボードにまとめ、開発者・チームリード・運用担当といった役割に合わせた見方で表示します。外部サーバーを使わず完全ローカルで動作し、ブラウザから直接 GitHub API と通信します。
+複数のリポジトリを扱うと、ビルドの状態があちこちに散らばり、ビルド待ちの間に集中が途切れがちです。ActionsBoard-Duo は CI/CD の状況を一つのダッシュボードにまとめ、開発者・チームリード・運用担当といった役割に合わせた見方で表示します。外部サーバーを使わず完全ローカルで動作し、ブラウザから直接 GitHub API と通信します。
 
 設計方針については [AGENTS.md](AGENTS.md) を参照してください。
 
@@ -119,7 +119,7 @@ The developer assumes no responsibility or liability for any damage, data loss, 
 
 ### 🔒 プライバシーとセキュリティ
 
-ActionsBoard-Solo は、プライバシーを最優先に設計しています。
+ActionsBoard-Duo は、プライバシーを最優先に設計しています。
 
 - **完全ローカル実行:** ブラウザから GitHub API と直接通信します。中継サーバーや外部プロキシ、追跡サービスは使いません。
 - **データ収集なし:** 利用状況の送信、アクセス解析、広告トラッカー、ユーザーデータの収集は行いません。

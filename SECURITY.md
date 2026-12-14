@@ -34,7 +34,7 @@ This project prioritizes user privacy and security through the following archite
 
 ### 1. Local-Only Architecture / 完全ローカル動作
 
-ActionsBoard-Solo operates entirely within your browser. All authentication tokens and monitoring settings are stored in `chrome.storage.local` on your device. No data is sent to external servers, ensuring your configuration remains private.
+ActionsBoard-Duo operates entirely within your browser. All authentication tokens and monitoring settings are stored in `chrome.storage.local` on your device. No data is sent to external servers, ensuring your configuration remains private.
 本拡張機能はブラウザ内で完結して動作します。すべての認証トークンや監視設定はデバイス上の `chrome.storage.local` に保存され、外部サーバーへの通信は一切行われません。
 
 ### 2. Vanilla JS (Zero Dependencies) / Vanilla JS の採用

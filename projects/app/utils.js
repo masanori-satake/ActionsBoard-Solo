@@ -1,5 +1,5 @@
 /**
- * Shared utility functions for ActionsBoard-Solo
+ * Shared utility functions for ActionsBoard-Duo
  */
 
 /**

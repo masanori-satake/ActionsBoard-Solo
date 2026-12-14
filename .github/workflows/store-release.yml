@@ -27,9 +27,9 @@ jobs:
     secrets: inherit
     with:
       stores: ${{ inputs.stores }}
-      # ActionsBoard-Solo の Chrome Web Store アイテム ID
+      # ActionsBoard-Duo の Chrome Web Store アイテム ID
       chrome_item_id: 'oofegjdjnldkikigimkadlleaiolionm'
-      # ActionsBoard-Solo の Edge 製品 ID（Partner Center、初回提出 2026-11-22）
+      # ActionsBoard-Duo の Edge 製品 ID（Partner Center、初回提出 2026-11-22）
       edge_product_id: '5966b334-efd1-4bb9-b479-2294d90bcc6b'
       # アイコンは release-package と同じく base の generate-icons で生成する
       generate_icons: true

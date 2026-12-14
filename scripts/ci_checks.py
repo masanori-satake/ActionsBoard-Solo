@@ -5,7 +5,7 @@ common-workflows の base-ci.yml は、このファイルが存在すれば自�
 プロジェクト固有の Python チェックをここに集約し、呼び出し側ワークフローの
 `with:` を空に保つ。
 
-現在の ActionsBoard-Solo のチェック項目:
+現在の ActionsBoard-Duo のチェック項目:
   - バージョン整合性 (check_version.py)
 """
 

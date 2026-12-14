@@ -1,5 +1,5 @@
 /**
- * ActionsBoard-Solo Options Script
+ * ActionsBoard-Duo Options Script
  */
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -1101,7 +1101,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `actionsboard-solo-config-${timestamp}.json`;
+    a.download = `actionsboard-duo-config-${timestamp}.json`;
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -1304,13 +1304,13 @@ document.addEventListener('DOMContentLoaded', async () => {
             'https://microsoftedge.microsoft.com/addons/detail/baedgadlmbiklkkcajkbhkkhadkjipji',
         },
         {
-          name: 'ActionsBoard-Solo',
+          name: 'ActionsBoard-Duo',
           chromeReason: 'storeReasonUnpublished',
           edgeUrl:
             'https://microsoftedge.microsoft.com/addons/detail/coipcfklopapiieokkgdopgnkboaekla',
         },
         {
-          name: 'ServiceRoute-Solo',
+          name: 'ServiceRoute-Duo',
           chromeReason: 'storeReasonUnpublished',
           edgeUrl:
             'https://microsoftedge.microsoft.com/addons/detail/nbnjdnbmglineinhnjklmfgcnblbofoo',

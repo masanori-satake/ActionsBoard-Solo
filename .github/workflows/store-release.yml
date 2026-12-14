@@ -11,8 +11,9 @@ on:
           - chrome
           - both
           - edge
-        # Edge の初回提出（Partner Center、2026-11-22）と初回審査後の再提出
-        # （2026-11-27）が済んだため、既定は both（両ストアへ提出）。
+        # 公開先は Edge のみ（Chrome は非公開方針）。ただし Chrome の
+        # 下書きは最新版に追随させておくため、既定は both とする。
+        # Chrome 側は chrome_publish: false でアップロードのみ（審査には出ない）。
         default: 'both'
 
 # 提出の直列化は base 側（ストア別ジョブの concurrency）で行うため、
@@ -27,9 +28,11 @@ jobs:
     secrets: inherit
     with:
       stores: ${{ inputs.stores }}
-      # ActionsBoard-Solo の Chrome Web Store アイテム ID
+      # ActionsBoard-Duo の Chrome Web Store アイテム ID
       chrome_item_id: 'oofegjdjnldkikigimkadlleaiolionm'
-      # ActionsBoard-Solo の Edge 製品 ID（Partner Center、初回提出 2026-11-22）
+      # Chrome は非公開のため、アップロードのみで下書きを更新し審査には出さない
+      chrome_publish: false
+      # ActionsBoard-Duo の Edge 製品 ID（Partner Center、初回提出 2026-11-22）
       edge_product_id: '5966b334-efd1-4bb9-b479-2294d90bcc6b'
       # アイコンは release-package と同じく base の generate-icons で生成する
       generate_icons: true

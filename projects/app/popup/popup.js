@@ -1,5 +1,5 @@
 /**
- * ActionsBoard-Solo Popup Script
+ * ActionsBoard-Duo Popup Script
  */
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -497,7 +497,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       }
     } catch (err) {
       console.error(
-        '[ActionsBoard-Solo] fetchAndShowLogs error: ' +
+        '[ActionsBoard-Duo] fetchAndShowLogs error: ' +
           (err?.name || 'Error') +
           ' ' +
           (err?.message || err),

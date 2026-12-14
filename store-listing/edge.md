@@ -1,4 +1,4 @@
-# ActionsBoard-Solo ストア掲載文正本（Microsoft Edge Add-ons）
+# ActionsBoard-Duo ストア掲載文正本（Microsoft Edge Add-ons）
 
 > READMEと `_locales` から起こしたもので、2026-12-09 にストア側の現行文と照合済みです。
 > **照合結果: この詳細説明は README 転記で、Edge の現行掲載文とは別物です。**
@@ -14,34 +14,34 @@
 
 ## 名前
 
-- English: ActionsBoard-Solo - GitHub Actions Dashboard & Failure Monitor
-- 日本語: ActionsBoard-Solo - GitHub Actionsの実行状況を一括監視
+- English: ActionsBoard-Duo - GitHub Actions Dashboard & Failure Monitor
+- 日本語: ActionsBoard-Duo - GitHub Actionsの実行状況を一括監視
 
 ## 短い説明（_locales と一致）
 
 English:
 
 ```text
-Track GitHub Actions runs in your registered workspaces from one dashboard. Spot CI failures at a glance & jump to logs. Fully local
+See GitHub Actions status for all your repositories in one dashboard. No relay server — talks directly to the GitHub API.
 ```
 
 日本語:
 
 ```text
-全リポジトリの GitHub Actions ワークフローの成功・失敗ステータスを一覧ダッシュボード化。CI/CDの失敗にいち早く気づき、ビルド待ち時間を削減します。完全ローカル。
+全リポジトリの GitHub Actions ワークフローの成功・失敗ステータスを一覧ダッシュボード化。CI/CDの失敗にいち早く気づき、ビルド待ち時間を削減します。中継サーバーなしで、GitHub API と直接通信します。
 ```
 
 ## 詳細説明（READMEから起こしたもの）
 
-# ActionsBoard-Solo - GitHub Actions Real-time Monitor
+# ActionsBoard-Duo - GitHub Actions Real-time Monitor
 
-~ Streamline your CI/CD workflow monitoring with a smart, context-oriented, 100% local Chrome extension dashboard ~
+~ Streamline your CI/CD workflow monitoring with a smart, context-oriented Chrome extension dashboard — no relay server ~
 
 ## Overview
 
-**ActionsBoard-Solo** is a privacy-first Chrome extension designed to monitor **GitHub Actions** workflows and GitHub Pages deployment statuses in real time.
+**ActionsBoard-Duo** is a privacy-first Chrome extension designed to monitor **GitHub Actions** workflows and GitHub Pages deployment statuses in real time.
 
-Managing multiple repositories often leads to scattered build statuses and lost productivity during build wait times. ActionsBoard-Solo consolidates all your **ci-cd** pipelines into a unified **monitoring-dashboard**, tailored specifically to developer roles (Developer, Team Lead, Operations). Operating 100% locally without external servers, it directly interacts with the official GitHub API right from your browser.
+Managing multiple repositories often leads to scattered build statuses and lost productivity during build wait times. ActionsBoard-Duo consolidates all your **ci-cd** pipelines into a unified **monitoring-dashboard**, tailored specifically to developer roles (Developer, Team Lead, Operations). With no relay server in between, it talks directly to the official GitHub API right from your browser.
 
 For design philosophy and guidelines, please refer to [AGENTS.md](AGENTS.md).
 
@@ -75,9 +75,9 @@ For design philosophy and guidelines, please refer to [AGENTS.md](AGENTS.md).
 
 ## 🔒 Privacy & Security
 
-ActionsBoard-Solo is engineered with a strict **Privacy-First** architecture:
+ActionsBoard-Duo is engineered with a strict **Privacy-First** architecture:
 
-- **100% Local Execution:** Communicates exclusively with the GitHub API directly from your browser. No middleman servers, external proxies, or tracking services.
+- **No Relay Server:** Communicates exclusively with the GitHub API directly from your browser. No middleman servers, external proxies, or tracking services.
 - **Zero Data Collection:** No telemetry, analytics, advertising trackers, or user data collection.
 - **Pure Vanilla JS:** Built entirely with standard Web APIs and Vanilla JS without third-party runtime libraries, reducing runtime dependency risk and avoiding black-box dependencies.
 
@@ -101,20 +101,20 @@ The developer assumes no responsibility or liability for any damage, data loss, 
 
 ### タイトル
 
-`ActionsBoard-Solo - GitHub Actionsの実行状況を一括監視`
+`ActionsBoard-Duo - GitHub Actionsの実行状況を一括監視`
 
 ### 概要
 
-**ActionsBoard-Solo** は、全リポジトリの GitHub Actions ワークフローの成功・失敗ステータスを一覧ダッシュボード化し、CI/CD の失敗にいち早く気づいてビルド待ち時間を削減するローカル完結型 Chrome 拡張機能です。
+**ActionsBoard-Duo** は、全リポジトリの GitHub Actions ワークフローの成功・失敗ステータスを一覧ダッシュボード化し、CI/CD の失敗にいち早く気づいてビルド待ち時間を削減する、中継サーバーなしの Chrome 拡張機能です。
 
-開発者、チームリード、運用保守といったユーザーのコンテキストに合わせた視点で情報を集約。外部サーバーを介さず、ブラウザから直接 GitHub API を通信する安全な設計です。
+開発者、チームリード、運用保守といったユーザーのコンテキストに合わせた視点で情報を集約。中継サーバーを介さず、ブラウザから直接 GitHub API と通信する安全な設計です。
 
 ### 主要機能
 
 - **コンテキスト指向型ダッシュボード:** 自分自身のアクティビティ（My Activity）、ワークスペース全体の健全性、運用バッチ監視など目的別に切り替え可能。
 - **2段階デプロイ追跡:** ワークフローの実行完了だけでなく、GitHub Pages への反映までを一気通貫で監視。
 - **ノイズレス通知:** 自分に関連するビルド失敗などの重要な状態変化のみを通知。
-- **完全ローカル＆プライバシー重視:** 外部サーバー通信・データ収集・外部依存ライブラリを一切使用しない Pure Vanilla JS 構成。
+- **中継サーバーなし＆プライバシー重視:** 通信先は GitHub API のみで、データ収集・外部依存ライブラリを一切使用しない Pure Vanilla JS 構成。
 
 ### 免責事項
 

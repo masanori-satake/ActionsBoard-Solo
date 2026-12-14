@@ -1,10 +1,10 @@
 const i18n = {
   ja: {
-    title: 'ActionsBoard-Solo - GitHub Actions ダッシュボード',
+    title: 'ActionsBoard-Duo - GitHub Actions ダッシュボード',
     subtitle: '自分専用の視点で GitHub Actions をスマートに監視',
     about_title: 'プロジェクト概要',
     about_p1:
-      'ActionsBoard-Solo は、GitHub Actions の実行状態と GitHub Pages のデプロイステータスをリアルタイムで追跡し、開発者の「待ち時間」を最小化するための Chrome 拡張機能です。',
+      'ActionsBoard-Duo は、GitHub Actions の実行状態と GitHub Pages のデプロイステータスをリアルタイムで追跡し、開発者の「待ち時間」を最小化するための Chrome 拡張機能です。',
     about_p2:
       '複数リポジトリを跨ぐプロジェクトにおいて、情報が分散しがちな GitHub Actions の状態を、ユーザーの役割（開発者、チームリード、運用保守）に合わせた「コンテキスト指向」の視点で集約します。',
     features_title: '主な特徴',
@@ -14,9 +14,9 @@ const i18n = {
     feature2_title: '2段階デプロイ追跡',
     feature2_p:
       'Actions の完了だけでなく、その後の GitHub Pages への反映（デプロイ完了）までを一気通貫で監視します。',
-    feature3_title: '完全ローカル・プライバシー',
+    feature3_title: '中継サーバーなし・プライバシー',
     feature3_p:
-      'GitHub PATや設定データはすべてブラウザ内に保存。外部サーバーへの送信は一切行いません。',
+      'GitHub PATや設定データはすべてブラウザ内に保存。中継サーバーを介さず、GitHub API と直接通信します。',
     feature4_title: 'アダプティブ・ポーリング',
     feature4_p: '利用状況に応じて API 通信頻度を最適化。通知も最小限の認知負荷で受け取れます。',
     cta_title: '今すぐ始めましょう',
@@ -30,7 +30,7 @@ const i18n = {
     nav_privacy: 'プライバシー',
     privacy_title: 'プライバシーポリシー',
     privacy_intro:
-      'ActionsBoard-Solo（以下「本拡張機能」）は、ユーザーのプライバシーを最優先に設計されています。',
+      'ActionsBoard-Duo（以下「本拡張機能」）は、ユーザーのプライバシーを最優先に設計されています。',
     privacy_h1: '1. データの収集と利用',
     privacy_p1:
       '本拡張機能は、GitHub API を使用してワークフローの実行状態を取得しますが、取得したデータやユーザーが設定したアクセストークン（PAT）を外部のサーバーに送信することはありません。すべてのデータはユーザーのブラウザ内（chrome.storage.local）でのみ保存・利用されます。',
@@ -44,7 +44,7 @@ const i18n = {
     privacy_p4:
       '本拡張機能の利用により生じたいかなる損害についても、開発者は一切の責任を負いません。自己責任でご利用ください。',
     back_home: 'ホームに戻る',
-    usage_title: 'ActionsBoard-Solo の使いかた',
+    usage_title: 'ActionsBoard-Duo の使いかた',
     usage_step1_t: '1. アカウントの設定',
     usage_step1_p:
       '拡張機能のオプション画面から、GitHub の Personal Access Token (PAT) を登録します。リポジトリの読み取り権限が必要です。',
@@ -61,11 +61,11 @@ const i18n = {
     lang_en: 'English',
   },
   en: {
-    title: 'ActionsBoard-Solo - GitHub Actions Dashboard',
+    title: 'ActionsBoard-Duo - GitHub Actions Dashboard',
     subtitle: 'Smart monitoring of GitHub Actions from your own perspective',
     about_title: 'Project Overview',
     about_p1:
-      "ActionsBoard-Solo is a Chrome extension that tracks the execution status of GitHub Actions and GitHub Pages deployment status in real-time, minimizing 'wait time' for developers.",
+      "ActionsBoard-Duo is a Chrome extension that tracks the execution status of GitHub Actions and GitHub Pages deployment status in real-time, minimizing 'wait time' for developers.",
     about_p2:
       "It aggregates information from multiple repositories in a 'context-oriented' view tailored to the user's role (Developer, Team Lead, Operations).",
     features_title: 'Key Features',
@@ -75,9 +75,9 @@ const i18n = {
     feature2_title: 'Two-Stage Deployment Tracking',
     feature2_p:
       'Monitors everything from Actions completion to the subsequent GitHub Pages reflection (deployment complete).',
-    feature3_title: 'Fully Local & Private',
+    feature3_title: 'No Relay Server & Private',
     feature3_p:
-      'GitHub PATs and configuration data are stored within the browser. No data is ever sent to external servers.',
+      'GitHub PATs and configuration data are stored within the browser. No relay server — talks directly to the GitHub API.',
     feature4_title: 'Adaptive Polling',
     feature4_p:
       'Optimizes API communication frequency based on usage. Receive notifications with minimal cognitive load.',
@@ -92,7 +92,7 @@ const i18n = {
     nav_privacy: 'Privacy',
     privacy_title: 'Privacy Policy',
     privacy_intro:
-      'ActionsBoard-Solo (hereinafter referred to as "this extension") is designed with user privacy as the top priority.',
+      'ActionsBoard-Duo (hereinafter referred to as "this extension") is designed with user privacy as the top priority.',
     privacy_h1: '1. Data Collection and Use',
     privacy_p1:
       "This extension uses the GitHub API to fetch workflow status. However, it does not send the fetched data or user-configured Personal Access Tokens (PAT) to any external servers. All data is stored and used only within the user's browser (chrome.storage.local).",
@@ -106,7 +106,7 @@ const i18n = {
     privacy_p4:
       'The developer shall not be liable for any damages arising from the use of this extension. Use at your own risk.',
     back_home: 'Back to Home',
-    usage_title: 'How to Use ActionsBoard-Solo',
+    usage_title: 'How to Use ActionsBoard-Duo',
     usage_step1_t: '1. Account Configuration',
     usage_step1_p:
       "Register your GitHub Personal Access Token (PAT) from the extension's options page. Repository read access is required.",

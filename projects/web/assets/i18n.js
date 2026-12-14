@@ -14,9 +14,9 @@ const i18n = {
     feature2_title: '2段階デプロイ追跡',
     feature2_p:
       'Actions の完了だけでなく、その後の GitHub Pages への反映（デプロイ完了）までを一気通貫で監視します。',
-    feature3_title: '完全ローカル・プライバシー',
+    feature3_title: '中継サーバーなし・プライバシー',
     feature3_p:
-      'GitHub PATや設定データはすべてブラウザ内に保存。外部サーバーへの送信は一切行いません。',
+      'GitHub PATや設定データはすべてブラウザ内に保存。中継サーバーを介さず、GitHub API と直接通信します。',
     feature4_title: 'アダプティブ・ポーリング',
     feature4_p: '利用状況に応じて API 通信頻度を最適化。通知も最小限の認知負荷で受け取れます。',
     cta_title: '今すぐ始めましょう',
@@ -75,9 +75,9 @@ const i18n = {
     feature2_title: 'Two-Stage Deployment Tracking',
     feature2_p:
       'Monitors everything from Actions completion to the subsequent GitHub Pages reflection (deployment complete).',
-    feature3_title: 'Fully Local & Private',
+    feature3_title: 'No Relay Server & Private',
     feature3_p:
-      'GitHub PATs and configuration data are stored within the browser. No data is ever sent to external servers.',
+      'GitHub PATs and configuration data are stored within the browser. No relay server — talks directly to the GitHub API.',
     feature4_title: 'Adaptive Polling',
     feature4_p:
       'Optimizes API communication frequency based on usage. Receive notifications with minimal cognitive load.',

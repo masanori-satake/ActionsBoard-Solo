@@ -32,10 +32,10 @@ If you discover a potential security vulnerability, please use the GitHub Privat
 This project prioritizes user privacy and security through the following architectural choices:
 本プロジェクトでは、ユーザーのプライバシーとセキュリティを最優先し、以下の設計指針を採用しています。
 
-### 1. Local-Only Architecture / 完全ローカル動作
+### 1. No Relay Server Architecture / 中継サーバーなしの構成
 
-ActionsBoard-Duo operates entirely within your browser. All authentication tokens and monitoring settings are stored in `chrome.storage.local` on your device. No data is sent to external servers, ensuring your configuration remains private.
-本拡張機能はブラウザ内で完結して動作します。すべての認証トークンや監視設定はデバイス上の `chrome.storage.local` に保存され、外部サーバーへの通信は一切行われません。
+ActionsBoard-Duo talks directly to the GitHub API from your browser, with no relay server in between. All authentication tokens and monitoring settings are stored in `chrome.storage.local` on your device and are never sent to any developer-operated server.
+本拡張機能は、中継サーバーを介さず、ブラウザから GitHub API と直接通信します。すべての認証トークンや監視設定はデバイス上の `chrome.storage.local` に保存され、開発者側のサーバーへ送信されることはありません。
 
 ### 2. Vanilla JS (Zero Dependencies) / Vanilla JS の採用
 

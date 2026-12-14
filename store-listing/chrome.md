@@ -102,9 +102,9 @@ The developer assumes no responsibility or liability for any damage, data loss, 
 
 ### 概要
 
-**ActionsBoard-Duo** は、全リポジトリの GitHub Actions ワークフローの成功・失敗ステータスを一覧ダッシュボード化し、CI/CD の失敗にいち早く気づいてビルド待ち時間を削減するローカル完結型 Chrome 拡張機能です。
+**ActionsBoard-Duo** は、全リポジトリの GitHub Actions ワークフローの成功・失敗ステータスを一覧ダッシュボード化し、CI/CD の失敗にいち早く気づいてビルド待ち時間を削減する、中継サーバーなしの Chrome 拡張機能です。
 
-開発者、チームリード、運用保守といったユーザーのコンテキストに合わせた視点で情報を集約。外部サーバーを介さず、ブラウザから直接 GitHub API を通信する安全な設計です。
+開発者、チームリード、運用保守といったユーザーのコンテキストに合わせた視点で情報を集約。中継サーバーを介さず、ブラウザから直接 GitHub API と通信する安全な設計です。
 
 ### 主要機能
 

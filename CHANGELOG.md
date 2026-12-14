@@ -4,11 +4,11 @@
 
 ### English
 
-- Renamed the extension from ActionsBoard-Solo to ActionsBoard-Duo: this extension connects to the GitHub API, so it does not fit the Solo series promise of not connecting to anything. Display names, documentation, and store listing text were updated; the extension ID, stored settings, and repository name are unchanged, and there is no behaviour change. Store submission is pending a separate decision.
+- Renamed the extension from ActionsBoard-Solo to ActionsBoard-Duo: this extension connects to the GitHub API, so it does not fit the Solo series promise of not connecting to anything. Display names, documentation, and store listing text were updated, and the "Fully local" wording was replaced with "No relay server" phrasing to match the rename; the extension ID, stored settings, and repository name are unchanged, and there is no behaviour change. Store submission is pending a separate decision.
 
 ### 日本語
 
-- 拡張機能名を ActionsBoard-Solo から ActionsBoard-Duo へ改名しました。GitHub API と通信する拡張であり、「つながない」という Solo シリーズの約束に合わないためです。表示名・文書・ストア掲載文を更新し、拡張ID・保存済み設定・リポジトリ名は変更していません。動作の変更はなく、ストアへの提出は別途判断します。
+- 拡張機能名を ActionsBoard-Solo から ActionsBoard-Duo へ改名しました。GitHub API と通信する拡張であり、「つながない」という Solo シリーズの約束に合わないためです。表示名・文書・ストア掲載文を更新し、「完全ローカル」の表記は改名に合わせて「中継サーバーなし」の表現へ差し替えました。拡張ID・保存済み設定・リポジトリ名は変更していません。動作の変更はなく、ストアへの提出は別途判断します。
 
 ## [1.4.11] - 2026-12-09
 

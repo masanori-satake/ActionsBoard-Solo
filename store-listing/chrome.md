@@ -16,31 +16,29 @@
 
 ## 短い説明（_locales と一致）
 
-> **判断待ち（2026-12-14 改名準備）:** 短い説明末尾の「Fully local / 完全ローカル」は、外とつながるため Duo へ改名する理由と矛盾する可能性があります。文面は未変更で、提出前に判断が必要です（`_locales` の説明文も同じ文言）。
-
 English:
 
 ```text
-Track GitHub Actions runs in your registered workspaces from one dashboard. Spot CI failures at a glance & jump to logs. Fully local
+See GitHub Actions status for all your repositories in one dashboard. No relay server — talks directly to the GitHub API.
 ```
 
 日本語:
 
 ```text
-全リポジトリの GitHub Actions ワークフローの成功・失敗ステータスを一覧ダッシュボード化。CI/CDの失敗にいち早く気づき、ビルド待ち時間を削減します。完全ローカル。
+全リポジトリの GitHub Actions ワークフローの成功・失敗ステータスを一覧ダッシュボード化。CI/CDの失敗にいち早く気づき、ビルド待ち時間を削減します。中継サーバーなしで、GitHub API と直接通信します。
 ```
 
 ## 詳細説明（READMEから起こしたもの）
 
 # ActionsBoard-Duo - GitHub Actions Real-time Monitor
 
-~ Streamline your CI/CD workflow monitoring with a smart, context-oriented, 100% local Chrome extension dashboard ~
+~ Streamline your CI/CD workflow monitoring with a smart, context-oriented Chrome extension dashboard — no relay server ~
 
 ## Overview
 
 **ActionsBoard-Duo** is a privacy-first Chrome extension designed to monitor **GitHub Actions** workflows and GitHub Pages deployment statuses in real time.
 
-Managing multiple repositories often leads to scattered build statuses and lost productivity during build wait times. ActionsBoard-Duo consolidates all your **ci-cd** pipelines into a unified **monitoring-dashboard**, tailored specifically to developer roles (Developer, Team Lead, Operations). Operating 100% locally without external servers, it directly interacts with the official GitHub API right from your browser.
+Managing multiple repositories often leads to scattered build statuses and lost productivity during build wait times. ActionsBoard-Duo consolidates all your **ci-cd** pipelines into a unified **monitoring-dashboard**, tailored specifically to developer roles (Developer, Team Lead, Operations). With no relay server in between, it talks directly to the official GitHub API right from your browser.
 
 For design philosophy and guidelines, please refer to [AGENTS.md](AGENTS.md).
 
@@ -76,7 +74,7 @@ For design philosophy and guidelines, please refer to [AGENTS.md](AGENTS.md).
 
 ActionsBoard-Duo is engineered with a strict **Privacy-First** architecture:
 
-- **100% Local Execution:** Communicates exclusively with the GitHub API directly from your browser. No middleman servers, external proxies, or tracking services.
+- **No Relay Server:** Communicates exclusively with the GitHub API directly from your browser. No middleman servers, external proxies, or tracking services.
 - **Zero Data Collection:** No telemetry, analytics, advertising trackers, or user data collection.
 - **Pure Vanilla JS:** Built entirely with standard Web APIs and Vanilla JS without third-party runtime libraries, reducing runtime dependency risk and avoiding black-box dependencies.
 
@@ -113,7 +111,7 @@ The developer assumes no responsibility or liability for any damage, data loss, 
 - **コンテキスト指向型ダッシュボード:** 自分自身のアクティビティ（My Activity）、ワークスペース全体の健全性、運用バッチ監視など目的別に切り替え可能。
 - **2段階デプロイ追跡:** ワークフローの実行完了だけでなく、GitHub Pages への反映までを一気通貫で監視。
 - **ノイズレス通知:** 自分に関連するビルド失敗などの重要な状態変化のみを通知。
-- **完全ローカル＆プライバシー重視:** 外部サーバー通信・データ収集・外部依存ライブラリを一切使用しない Pure Vanilla JS 構成。
+- **中継サーバーなし＆プライバシー重視:** 通信先は GitHub API のみで、データ収集・外部依存ライブラリを一切使用しない Pure Vanilla JS 構成。
 
 ### 免責事項
 

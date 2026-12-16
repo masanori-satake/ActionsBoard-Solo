@@ -1,4 +1,3 @@
-/* eslint-env jest, node */
 const {
   getWorkflowStatus,
   shouldNotify,

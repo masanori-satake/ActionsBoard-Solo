@@ -8,7 +8,7 @@
 ## 基本情報
 
 - ストア: Microsoft Edge Add-ons
-- 公開ページ: https://microsoftedge.microsoft.com/addons/detail/coipcfklopapiieokkgdopgnkboaekla
+- 公開ページ: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/coipcfklopapiieokkgdopgnkboaekla)
 - 製品 ID（Partner Center）: `5966b334-efd1-4bb9-b479-2294d90bcc6b`
 - カテゴリ: Productivity（提出時に確定）
 
@@ -33,6 +33,7 @@ See GitHub Actions status for all your repositories in one dashboard. No relay s
 
 ## 詳細説明（READMEから起こしたもの）
 
+<!-- markdownlint-disable-next-line MD025 -->
 # ActionsBoard-Duo - GitHub Actions Real-time Monitor
 
 ~ Streamline your CI/CD workflow monitoring with a smart, context-oriented Chrome extension dashboard — no relay server ~

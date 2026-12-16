@@ -30,7 +30,11 @@ See GitHub Actions status for all your repositories in one dashboard. No relay s
 
 ## 詳細説明（READMEから起こしたもの）
 
+<!-- markdownlint-disable MD025 -->
+
 # ActionsBoard-Duo - GitHub Actions Real-time Monitor
+
+<!-- markdownlint-enable MD025 -->
 
 ~ Streamline your CI/CD workflow monitoring with a smart, context-oriented Chrome extension dashboard — no relay server ~
 

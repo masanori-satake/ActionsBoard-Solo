@@ -17,7 +17,7 @@ We currently support the following versions for security updates.
 If you discover a potential security vulnerability, please use the GitHub Private Vulnerability Reporting feature.
 セキュリティ上の脆弱性を発見された場合は、**GitHubのプライベート報告機能（Private Vulnerability Reporting）**を使用して報告してください。
 
-### How to report / 報告手順:
+### How to report / 報告手順
 
 1. On GitHub.com, navigate to the main page of the repository.
 2. Under the repository name, click **Security**.

@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.4.13] - 2026-12-20
+
+### English
+
+- Rewrote the privacy policy page (`projects/web/privacy.html`) in the series-standard structure (basic policy, stored data, external transmission, permissions, retention and deletion, third-party provision, policy changes, contact), based on the actual implementation: data is stored only in `chrome.storage.local`, and the only external communication is a direct connection to the GitHub API (`api.github.com`, or a user-specified GitHub Enterprise instance) with no relay server. The README Privacy badge now links to the published privacy policy page. No behaviour change, and no store submission for this version.
+
+### 日本語
+
+- プライバシーポリシーページ（`projects/web/privacy.html`）をシリーズ標準の節構成（基本方針、扱うデータと保存場所、外部送信、権限の利用目的、保持と削除、第三者提供、ポリシーの変更、問い合わせ）へ書き換えました。内容は実態に基づき、保存先は `chrome.storage.local` のみ、外部通信は GitHub API（`api.github.com`、または利用者が指定した GitHub Enterprise インスタンス）への中継サーバーなしの直接接続だけであることを明記しています。README の Privacy バッヂのリンク先も公開中のプライバシーポリシーページへ統一しました。動作の変更はなく、この版はストアへ提出しません。
+
 ## [1.4.12] - 2026-12-14
 
 ### English

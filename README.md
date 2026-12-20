@@ -1,9 +1,9 @@
 # ActionsBoard-Duo - GitHub Actions Real-time Monitor
 
-[![version](https://img.shields.io/badge/version-1.4.12-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.4.13-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/oofegjdjnldkikigimkadlleaiolionm?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/oofegjdjnldkikigimkadlleaiolionm)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Privacy: No Relay Server](https://img.shields.io/badge/Privacy-No%20Relay%20Server-brightgreen)](#-privacy--security)
+[![Privacy: No Relay Server](https://img.shields.io/badge/Privacy-No%20Relay%20Server-brightgreen)](https://masanori-satake.github.io/ActionsBoard-Solo/privacy.html)
 
 <p align="center">
   <strong>Language / 言語:</strong> <a href="#english">English</a> | <a href="#japanese">日本語</a>
@@ -60,6 +60,8 @@ ActionsBoard-Duo is engineered with a strict **Privacy-First** architecture:
 - **No Relay Server:** Communicates exclusively with the GitHub API directly from your browser. No middleman servers, external proxies, or tracking services.
 - **Zero Data Collection:** No telemetry, analytics, advertising trackers, or user data collection.
 - **Pure Vanilla JS:** Built entirely with standard Web APIs and Vanilla JS without third-party runtime libraries, reducing runtime dependency risk and avoiding black-box dependencies.
+
+See the [Privacy Policy](https://masanori-satake.github.io/ActionsBoard-Solo/privacy.html) for details on stored data, external communication, and permissions.
 
 ## Directory Structure
 
@@ -124,6 +126,8 @@ ActionsBoard-Duo は、プライバシーを最優先に設計しています。
 - **中継サーバーなし:** ブラウザから GitHub API と直接通信します。中継サーバーや外部プロキシ、追跡サービスは使いません。
 - **データ収集なし:** 利用状況の送信、アクセス解析、広告トラッカー、ユーザーデータの収集は行いません。
 - **Pure Vanilla JS:** 標準の Web API と Vanilla JS だけで作られており、外部ライブラリへの依存がありません。
+
+保存データ、外部通信、権限の詳細は[プライバシーポリシー](https://masanori-satake.github.io/ActionsBoard-Solo/privacy.html)を参照してください。
 
 ### ディレクトリ構成
 

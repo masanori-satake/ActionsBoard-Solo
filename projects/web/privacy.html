@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title data-i18n="privacy_title">プライバシーポリシー - ActionsBoard-Duo</title>
+    <title data-i18n="privacy_doc_title">プライバシーポリシー - ActionsBoard-Duo</title>
     <style>
       :root {
         --md-sys-color-primary: #006493;
@@ -26,6 +26,15 @@
       h1 {
         border-bottom: 1px solid var(--md-sys-color-outline);
         padding-bottom: 8px;
+      }
+      h2 {
+        margin-top: 32px;
+      }
+      ul {
+        padding-left: 24px;
+      }
+      .meta {
+        color: var(--md-sys-color-outline);
       }
       footer {
         margin-top: 40px;
@@ -59,32 +68,103 @@
     </div>
     <main>
       <h1 data-i18n="privacy_title">プライバシーポリシー</h1>
+      <p class="meta" data-i18n="privacy_meta">
+        対象拡張機能: ActionsBoard-Duo / 最終更新日: 2026年12月20日 / 開発者: masanori-satake
+      </p>
       <p data-i18n="privacy_intro">
-        ActionsBoard-Duo（以下「本拡張機能」）は、ユーザーのプライバシーを最優先に設計されています。
+        ActionsBoard-Duo（以下「本拡張機能」）は、中継サーバーなし（No Relay
+        Server）で動作します。通信は利用者のブラウザから GitHub API
+        へ直接行われ、開発者のサーバーを経由することはありません。
       </p>
 
-      <h2 data-i18n="privacy_h1">1. データの収集と利用</h2>
-      <p data-i18n="privacy_p1">
-        本拡張機能は、GitHub API
-        を使用してワークフローの実行状態を取得しますが、取得したデータやユーザーが設定したアクセストークン（PAT）を外部のサーバーに送信することはありません。すべてのデータはユーザーのブラウザ内（chrome.storage.local）でのみ保存・利用されます。
+      <h2 data-i18n="privacy_s1_h">1. 基本方針</h2>
+      <p data-i18n="privacy_s1_p">
+        開発者は、利用者のデータを収集しません。本拡張機能には、テレメトリ、アクセス解析、広告、クラッシュレポート送信、利用者追跡のいずれも含まれていません。
       </p>
 
-      <h2 data-i18n="privacy_h2">2. 外部通信について</h2>
-      <p data-i18n="privacy_p2">
-        本拡張機能は、GitHub API（api.github.com または指定された GHE
-        インスタンス）以外との通信を行いません。アクセス解析（Google
-        Analytics等）や広告ネットワーク、クラッシュレポート送信などの外部通信も一切含まれていません。
+      <h2 data-i18n="privacy_s2_h">2. 扱うデータと保存場所</h2>
+      <p data-i18n="privacy_s2_p">
+        本拡張機能が扱うデータは、すべて利用者のブラウザ内の chrome.storage.local
+        に保存されます。chrome.storage.sync による同期や IndexedDB
+        への保存は行いません。保存されるのは次のデータです。
+      </p>
+      <ul>
+        <li data-i18n="privacy_s2_li1">
+          認証設定: 設定名、GitHub のアクセストークン（PAT）、API の接続先 URL
+        </li>
+        <li data-i18n="privacy_s2_li2">
+          ワークスペース設定（リポジトリの所有者・名前、ワークフロー）、通知設定、表示モード、取得した
+          GitHub のログイン名
+        </li>
+        <li data-i18n="privacy_s2_li3">
+          取得結果のキャッシュ: ワークフローの実行状態と履歴、GitHub Pages のデプロイ状態
+        </li>
+      </ul>
+
+      <h2 data-i18n="privacy_s3_h">3. 外部送信</h2>
+      <p data-i18n="privacy_s3_p">
+        本拡張機能の外部通信は、利用者が指定した GitHub API
+        への直接接続だけです。中継サーバーや外部プロキシは使いません。接続先は次のいずれかです。
+      </p>
+      <ul>
+        <li data-i18n="privacy_s3_li1">既定の接続先: api.github.com（GitHub 公式 API）</li>
+        <li data-i18n="privacy_s3_li2">
+          利用者が認証設定で指定した GitHub Enterprise（GHE）インスタンスの API
+          接続先（そのホストへのアクセス権限を利用者が許可した場合のみ）
+        </li>
+      </ul>
+      <p data-i18n="privacy_s3_p2">
+        これらの接続先へ送るのは、認証のためのアクセストークン（Authorization
+        ヘッダー）と、状態を取得するリポジトリの所有者・名前、ワークフローを特定する情報を含む API
+        リクエストです（ログイン名、ワークフロー一覧、実行状態、GitHub Pages
+        のデプロイ状態、失敗したジョブの情報の取得）。上記以外の送信先との通信は行いません。
       </p>
 
-      <h2 data-i18n="privacy_h3">3. 権限の利用について</h2>
-      <p data-i18n="privacy_p3">
-        本拡張機能は、GitHub API
-        へのアクセスおよびバックグラウンドでのポーリング、通知の表示のために必要な権限のみを要求します。
+      <h2 data-i18n="privacy_s4_h">4. 権限の利用目的</h2>
+      <ul>
+        <li data-i18n="privacy_s4_li1">
+          storage: 設定と取得結果のキャッシュをブラウザ内に保存するため
+        </li>
+        <li data-i18n="privacy_s4_li2">alarms: ワークフローの実行状態を定期的に取得するため</li>
+        <li data-i18n="privacy_s4_li3">
+          notifications: ワークフローの失敗やデプロイ完了を知らせるため
+        </li>
+        <li data-i18n="privacy_s4_li4">sidePanel: ダッシュボードをサイドパネルに表示するため</li>
+        <li data-i18n="privacy_s4_li5">
+          host_permissions（https://api.github.com/*）: GitHub 公式 API と直接通信するため
+        </li>
+        <li data-i18n="privacy_s4_li6">
+          optional_host_permissions（https://*/*、http://*/*）: 利用者が指定した GHE
+          インスタンスのホストへ、その都度許可を得て接続するため
+        </li>
+      </ul>
+
+      <h2 data-i18n="privacy_s5_h">5. 保持と削除</h2>
+      <p data-i18n="privacy_s5_p">
+        保存されたデータは、利用者が設定画面で削除またはリセットするまで、あるいは本拡張機能をアンインストールするまで、ブラウザ内に保持されます。リセットでは保存データがすべて消去されます。同期は行わないため、本拡張機能がデータを他の端末へ複製することはありません。設定のエクスポートは利用者の操作でのみ行われ、エクスポートファイルにアクセストークンは含まれません。
       </p>
 
-      <h2 data-i18n="privacy_h4">4. 免責事項</h2>
-      <p data-i18n="privacy_p4">
-        本拡張機能の利用により生じたいかなる損害についても、開発者は一切の責任を負いません。自己責任でご利用ください。
+      <h2 data-i18n="privacy_s6_h">6. 第三者提供</h2>
+      <p data-i18n="privacy_s6_p">
+        開発者が利用者のデータを第三者に提供することはありません。アクセストークンと API
+        リクエストの送信先は、利用者が指定した GitHub（または GHE
+        インスタンス）だけであり、その取り扱いは当該サービスのポリシーに従います。
+      </p>
+
+      <h2 data-i18n="privacy_s7_h">7. ポリシーの変更</h2>
+      <p data-i18n="privacy_s7_p">
+        本ポリシーを変更する場合は、本ページを更新し、最終更新日を改めます。
+      </p>
+
+      <h2 data-i18n="privacy_s8_h">8. 問い合わせ</h2>
+      <p>
+        <span data-i18n="privacy_s8_p">本ポリシーに関する問い合わせは、GitHub リポジトリの</span>
+        <a
+          href="https://github.com/masanori-satake/ActionsBoard-Solo/issues"
+          data-i18n="privacy_s8_link"
+          >Issues</a
+        >
+        <span data-i18n="privacy_s8_p2">へお願いします。</span>
       </p>
 
       <p><a href="index.html" data-i18n="back_home">ホームに戻る</a></p>
